@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remote-admin-tool"
+version = "0.1.0"
+description = "Authenticated Python client/server remote administration tool"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Copilot" }]
+
+[project.scripts]
+remote-admin-tool = "remote_admin_tool.cli:main"
+remote-admin-gui = "remote_admin_tool.gui:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
